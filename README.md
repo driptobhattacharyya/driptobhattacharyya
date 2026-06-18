@@ -51,7 +51,7 @@ I'm **Dripto**, a passionate **AI Engineer** and **Data Analyst** with a knack f
 
 ### 📫 **Let's Connect!**  
 <p align="center">
-  <a href="https://sites.google.com/student.onlinedegree.iitm.ac.in/portfolio-driptobhattacharyya?usp=sharing">
+  <a href="https://driptobhattacharyya.driptoagain2.workers.dev">
     <img src="https://img.shields.io/badge/Portfolio-%2312100E.svg?style=for-the-badge&logo=firefox&logoColor=white" alt="Portfolio"/>
   </a>
   <a href="https://www.linkedin.com/in/dripto-bhattacharyya/">
