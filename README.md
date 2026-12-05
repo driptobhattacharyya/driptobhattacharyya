@@ -7,14 +7,14 @@
 </p>
 
 <p align="center">
-  <a href="https://driptobhattacharyya.driptoagain2.workers.dev"><img src="https://img.shields.io/badge/Portfolio-12100E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://driptobhattacharyya.com"><img src="https://img.shields.io/badge/Portfolio-12100E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
   <a href="https://www.linkedin.com/in/dripto-bhattacharyya/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://huggingface.co/DriptoBhattacharyya"><img src="https://img.shields.io/badge/Hugging_Face-FFCC00?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face"/></a>
   <a href="mailto:dripto.215@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://linktr.ee/driptobhattacharyya"><img src="https://img.shields.io/badge/Linktree-43E55E?style=for-the-badge&logo=linktree&logoColor=black" alt="Linktree"/></a>
 </p>
 
-> 💬 My portfolio has a chat agent (hybrid BM25 + vector RAG on a Cloudflare Worker) that answers questions about my work. [Ask it anything](https://driptobhattacharyya.driptoagain2.workers.dev/chat).
+> 💬 My portfolio has a chat agent (hybrid BM25 + vector RAG on a Cloudflare Worker) that answers questions about my work. [Ask it anything](https://driptobhattacharyya.com/chat).
 
 ---
 
@@ -43,7 +43,7 @@ An LMS with a course-grounded AI tutor that cites its sources, graded coding pro
 A full-stack store with shopper, manager and admin roles, where every visitor gets a private SQLite sandbox, a live view of the database changing and a locked-down SQL console. Celery + Redis background e-mail jobs.<br/>
 <sub>Flask · Vue 3 · Celery · Redis · Docker · Render · Cloudflare Workers</sub>
 
-**✨ [This portfolio](https://driptobhattacharyya.driptoagain2.workers.dev)** · [code](https://github.com/driptobhattacharyya/Portfolio-Website-Frontend)<br/>
+**✨ [This portfolio](https://driptobhattacharyya.com)** · [code](https://github.com/driptobhattacharyya/Portfolio-Website-Frontend)<br/>
 TanStack Start on a single Cloudflare Worker, with a RAG chat agent: input guard, query rewrite, BM25 + Vectorize hybrid retrieval fused with RRF, cited answers, and an offline retrieval eval in CI.<br/>
 <sub>TanStack Start · React 19 · Cloudflare Workers · Vectorize · R2 · OpenAI</sub>
 
@@ -106,15 +106,15 @@ TanStack Start on a single Cloudflare Worker, with a RAG chat agent: input guard
 - 🥈 **Joint runner-up**, IIT Madras BS GenAI Workshop (2026), with Career Atlas
 - 🎤 **Speaker**, *The Convergence Room: AI Works for Me* by Straive & AIM, Hyderabad (July 2026)
 - 🥇 **Winner**, Hack-o-Pitch 2022
-- 🐍 **Top 8**, Python Coding Challenge 3.0
+- 🐍 **Finalist** (one of 8), Python Coding Challenge 3.0
 - ☁️ AWS Certified **Data Engineer – Associate** · AWS Certified **Cloud Practitioner**
 - 🤖 Hugging Face **AI Agents Course** · **MCP for Product Automation** · LangChain Academy **Deep Research with LangGraph**
 - 🔷 Microsoft **AI-900** · **DP-900** · Generative AI with Azure OpenAI
 
-Full archive on the [credentials page](https://driptobhattacharyya.driptoagain2.workers.dev/credentials).
+Full archive on the [credentials page](https://driptobhattacharyya.com/credentials).
 
 ---
 
 ### ⚡ Fun fact
 
-🇯🇵 I'm learning **Japanese**. Outside work I speak English, Bengali and Hindi.
+🇯🇵 I'm learning **Japanese** and have just passed the **JLPT N5**. Outside work I speak English, Bengali and Hindi.
